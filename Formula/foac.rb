@@ -1,28 +1,28 @@
 class Foac < Formula
   desc "Father Of All CLIs, one CLI for every service your agents touch"
   homepage "https://github.com/alephic-ai/foac"
-  version "2.36.1"
+  version "2.37.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/alephic-ai/foac/releases/download/v2.36.1/foac-aarch64-apple-darwin.tar.gz"
-      sha256 "eedda1e64bd68fde70444d92403c5c1fc702d0a28c8201fbe297425de55ca375"
+      url "https://github.com/alephic-ai/foac/releases/download/v2.37.0/foac-aarch64-apple-darwin.tar.gz"
+      sha256 "01a6f97681c4b584f1e66122d403b967b3b736353538fafe92ab27d3b26e278f"
     end
     on_intel do
-      url "https://github.com/alephic-ai/foac/releases/download/v2.36.1/foac-x86_64-apple-darwin.tar.gz"
-      sha256 "1a8a1c784c5d1bb504915b049924a29281913e84afeb446ec4d205742f7a3608"
+      url "https://github.com/alephic-ai/foac/releases/download/v2.37.0/foac-x86_64-apple-darwin.tar.gz"
+      sha256 "cb8e8287a12a06229c4ff5fab403c315ddc2deaf7c354829e91db94f2f63d2b0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alephic-ai/foac/releases/download/v2.36.1/foac-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "179dae4fa3a3bb9f9c588a5e2128aaa56427d01ec2c32cb76a3cc0e180ad59b3"
+      url "https://github.com/alephic-ai/foac/releases/download/v2.37.0/foac-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b3c869dfec1bdaa34b9144240c30911650b77995b927a8ac44dedb2db76059ab"
     end
     on_intel do
-      url "https://github.com/alephic-ai/foac/releases/download/v2.36.1/foac-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6cb27038d0053d1e92b2c39524a8357d78a3fe71acee942bb11073c9df7998cb"
+      url "https://github.com/alephic-ai/foac/releases/download/v2.37.0/foac-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "07d378b31dc0e6e604ee7419e29dd3344de10c6afdb12a10a8444154bc8dcc1f"
     end
   end
 
